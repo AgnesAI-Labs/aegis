@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "aegis",
+  "version": "2.17.0",
+  "canonicalId": "npm:aegis@2.17.0",
+  "originRepo": "GanyuanRan/Aegis",
+  "sourceDigest": "sha256:6e4f0937bbfd202f837cf116dd9bbfb2325754809a88302c4b1791495d2e3230",
+  "candidateDigest": "sha256:46ccc6414d496d0c193d13db30a070aa64a08f36dae9342b77a4617c6713ad7a",
+  "updatedAt": "2026-12-18T09:12:51.936Z"
+}
