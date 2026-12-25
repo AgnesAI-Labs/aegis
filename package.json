@@ -1,35 +1,56 @@
 {
   "name": "aegis",
-  "version": "2.17.0",
-  "description": "Aegis method pack: disciplined engineering skills (planning, debugging, review, verification) that make AI coding agents trustworthy.",
-  "license": "MIT",
+  "version": "2.18.0",
+  "description": "Aegis method-pack workflows for planning, debugging, review, verification, and delivery, bundled as reusable Skills.",
   "type": "module",
+  "license": "MIT",
   "exports": "./index.mjs",
   "files": [
     "index.mjs",
-    "README.md"
+    "skills",
+    "README.md",
+    "LICENSE"
   ],
   "keywords": [
-    "agh-plugin",
     "agent-skills",
     "aegis",
-    "method-pack"
+    "method-pack",
+    "planning",
+    "debugging",
+    "verification",
+    "workflow"
   ],
+  "homepage": "https://github.com/GanyuanRan/Aegis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GanyuanRan/Aegis.git"
+  },
   "engines": {
-    "agh": ">=0.1.0 <0.2.0"
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=24.10"
   },
   "agnes": {
+    "provides": [
+      "skills"
+    ],
     "plugins": [
       {
-        "export": "aegisMethodPack",
+        "export": "main",
         "apiRange": "^5.0.0",
         "inject": [
           "skills"
-        ]
+        ],
+        "metadata": {
+          "displayName": "Aegis method pack",
+          "summary": "Engineering workflows with evidence and owner discipline.",
+          "description": "Bundles the Aegis planning, debugging, review, verification, and delivery Skills for AGH sessions."
+        }
       }
     ],
-    "provides": [
-      "skills"
-    ]
+    "metadata": {
+      "displayName": "Aegis method pack",
+      "summary": "Engineering workflows with evidence and owner discipline.",
+      "description": "Bundles the Aegis planning, debugging, review, verification, and delivery Skills for AGH sessions."
+    }
   }
 }

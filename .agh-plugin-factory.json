@@ -1,10 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
   "packageName": "aegis",
-  "version": "2.17.0",
-  "canonicalId": "npm:aegis@2.17.0",
+  "version": "2.18.0",
+  "canonicalId": "npm:aegis@2.18.0",
   "originRepo": "GanyuanRan/Aegis",
-  "sourceDigest": "sha256:6e4f0937bbfd202f837cf116dd9bbfb2325754809a88302c4b1791495d2e3230",
-  "candidateDigest": "sha256:46ccc6414d496d0c193d13db30a070aa64a08f36dae9342b77a4617c6713ad7a",
-  "updatedAt": "2026-12-18T09:12:51.936Z"
+  "sourceDigest": "sha256:7ba5cc40016ed8704463d5b967e74cbde1cb84b05f07b3c86e0d3ffbd3f114ca",
+  "candidateDigest": "sha256:97f59b7b1d72b669c79cc1ef952a0079eaa6d662f8627fdb2c659baae23477c1",
+  "updatedAt": "2026-12-25T03:15:42.256Z"
 }
